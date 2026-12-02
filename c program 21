@@ -1,0 +1,17 @@
+#include <stdio.h>
+int globalCount = 10;
+void demo() {
+auto int a = 0;
+static int s = 0;
+a++;
+s++;
+printf("auto a = %d, static s = %d\n", a, s);
+} int main()
+{ extern int globalCount;
+register int i;
+for (i = 1; i <= 3; i++) {
+printf("Call %d -> ", i);
+demo();
+} printf("extern globalCount = %d\n", globalCount);
+return 0;
+}
