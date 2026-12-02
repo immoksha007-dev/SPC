@@ -1,0 +1,16 @@
+#include <stdio.h>
+int globalVar = 100;            // global scope
+const float GST_RATE = 18.5;    // constant
+int main() {
+int studentAge = 20;
+float cgpa = 8.75;
+char grade = 'A';
+int local_var = 5;
+printf("int: %d, float: %.2f, char: %c\n", studentAge, cgpa, grade);
+printf("Constant GST_RATE = %.1f\n", GST_RATE);
+printf("Global = %d, Local = %d\n", globalVar, local_var); {
+int local_var = 50;     // inner block scope
+printf("Inner local_var = %d\n", local_var);   }
+printf("Outer local_var = %d\n", local_var);
+return 0;
+}
