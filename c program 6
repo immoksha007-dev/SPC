@@ -1,0 +1,27 @@
+#include <stdio.h>
+int main() {
+char ch = 'Z';
+short int a = 10;
+int b = 20;
+long int c = 123456789L;
+long long int d = 123456789012LL;
+unsigned int e = 40000;
+float f = 3.14f;
+double g = 3.14159265;
+long double h = 3.14159265358979L;
+printf("char        : %zu bytes\n", sizeof(ch));
+printf("short int   : %zu bytes\n", sizeof(a));
+printf("int         : %zu bytes\n", sizeof(b));
+printf("long int    : %zu bytes\n", sizeof(c));
+printf("long long   : %zu bytes\n", sizeof(d));
+printf("unsigned int: %zu bytes\n", sizeof(e));
+printf("float       : %zu bytes\n", sizeof(f));
+printf("double      : %zu bytes\n", sizeof(g));
+printf("long double : %zu bytes\n", sizeof(h));
+printf("\na + b = %d\n", a + b);
+printf("a - b = %d\n", a - b);
+printf("a * b = %d\n", a * b);
+printf("b / a = %d\n", b / a);
+printf("b %% a = %d\n", b % a);
+return 0;
+}
